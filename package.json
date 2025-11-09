@@ -1,0 +1,7 @@
+{
+  "dependencies": {
+    "@ffmpeg/ffmpeg": "^0.12.15",
+    "@ffmpeg/util": "^0.12.2",
+    "@wailsio/runtime": "^3.0.0-alpha.72"
+  }
+}
